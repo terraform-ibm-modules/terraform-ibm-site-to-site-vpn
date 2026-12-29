@@ -16,7 +16,7 @@ module "resource_group" {
 ##############################################################################
 resource "tls_private_key" "ssh_key" {
   algorithm = "RSA"
-  rsa_bits  = 4096
+  rsa_bits  = var.rsa_bits
 }
 
 locals {
