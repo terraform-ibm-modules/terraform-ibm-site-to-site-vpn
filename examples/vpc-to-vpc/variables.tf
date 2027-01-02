@@ -44,3 +44,9 @@ variable "preshared_key" {
   default     = "somestring"
   sensitive   = true
 }
+
+variable "rsa_bits" {
+  type        = number
+  description = "Size of the generated RSA SSH key, in bits"
+  default     = 4096
+}
